@@ -1,1 +1,1 @@
-If you have any questions or want to chat with the community, you can join our [Discord](https://discordapp.com/invite/UznZnZR)
+join our [Discord](https://discordapp.com/invite/UznZnZR) if you have any questions or want to chat with the community
