@@ -4,12 +4,14 @@
 ## I want to create a Command
 A command is an input received when a player types something in their chatbox, prefixed with `::`. For example `::food`. We would create a file named (including its extension) ``food_command.kts``. It would contain the following code:
 
+```kotlin    
     package gg.rsmod.plugins.content.test // 1
 
     on_command("food") { // 2
         player.inventory.add(391, 28) // 3
         player.message("You have spawned some food.") // 4        
     }
+```
     
 This is a pretty simple plugin. Let's go over the lines of code that are labeled.
 
@@ -21,6 +23,7 @@ This is a pretty simple plugin. Let's go over the lines of code that are labeled
 ## I want to create a "Timed" Task
 A "timed" task is logic that can take more than a single _game-cycle_ to complete. Some examples are skills that are continuous, dialogs that wait for input, or cutscenes.
 
+```kotlin    
     package gg.rsmod.plugins.content.test
         
     on_obj_option(obj = 1278, option = "cut") { // 1
@@ -32,6 +35,7 @@ A "timed" task is logic that can take more than a single _game-cycle_ to complet
             player.message("You get some logs.")
         }
     }
+```
 
 This plugin is a bit more tedious to understand, but it's mostly just because you'll need some time to learn the method names for certain features. Let's go over the labeled code:
 
@@ -44,12 +48,16 @@ This plugin is a bit more tedious to understand, but it's mostly just because yo
 ## I want to create a Dialog
 Creating a dialog plugin is similar to that of the `timed task` plugin. We will use the `chatNpc` functionality in this example.
 
+```kotlin    
+    package gg.rsmod.plugins.content.test
+
     on_npc_option(npc = 401, option = "talk-to") {
         player.queue { // 1
             chatNpc("Hello, adventurer.") // 2
             chatPlayer("Good day, Turael!")
         }
     }
+```
 
 1. Again, we need ``player.queue`` since dialogs require to wait until the player clicks on the 'continue' option in the dialog box.
 2. There's several dialog methods we can use, these are some of them:
