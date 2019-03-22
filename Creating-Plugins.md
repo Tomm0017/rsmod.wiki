@@ -1,4 +1,4 @@
-* Plugins must be created in **KotlinScript** files, notated by the .kts extension.
+* Plugins must be created in **KotlinScript** files, notated by the ``.kts`` extension.
 * Plugin files **should always** be defined in lowercase with underscores for separation. For example if we want to create a fishing plugin, we may make a file named ``fishing.kts``
 
 ## I want to create a Command
