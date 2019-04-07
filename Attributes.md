@@ -24,12 +24,12 @@ package gg.rsmod.plugins.content.minigames.pestcontrol
 // "pc_win_count"
 val GAME_WIN_COUNT = AttributeKey<Int>("pc_win_count")
 
-fun informOfWinCount(player: Player) {
+fun inform_of_win_count(player: Player) {
     val wins = player.attr.getOrDefault(GAME_WIN_COUNT, 0)
     player.message("You have won $wins pest control games.")
 }
 
-fun setWinCount(player: Player, count: Int) {
+fun set_win_count(player: Player, count: Int) {
     player.attr[GAME_WIN_COUNT] = count
     player.message("You now have $count pest control wins.")
 }
