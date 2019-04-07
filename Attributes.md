@@ -19,6 +19,8 @@ Attributes are made up of two parts:
 ```kotlin
 package gg.rsmod.plugins.content.minigames.pestcontrol
 
+// If we want the attribute to save on log-out, we specify a name 
+// inside the AttributeKey. In this case, it'll be saved as ``pc_win_count``
 val GAME_WIN_COUNT = AttributeKey<Int>("pc_win_count")
 
 fun informOfWinCount(player: Player) {
