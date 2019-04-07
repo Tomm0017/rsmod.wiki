@@ -23,8 +23,14 @@ package gg.rsmod.plugins.content.mechanics.poison
 // inside the TimerKey.
 val NEXT_POISON_DMG = TimerKey()
 
+// To test, we can create a short command to poison ourselves.
+on_command("poisonme") {
+    player.timers[NEXT_POISON_DMG] = 4 // Queue the timer to be invoked in 4 game cycles
+}
+
 on_timer(NEXT_POISON_DMG) {
     val damage = 4
     player.hit(damage)
+    player.timers[NEXT_POISON_DMG] = 4 // Queue the timer to be invoked in 4 game cycles
 }
 ```
