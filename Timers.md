@@ -1,6 +1,6 @@
 ### What are timers?
 
-Timers are a way to execute logic at a specific intervals for players or npcs.
+Timers are a way to execute logic at specific intervals for players or npcs.
 
 ### Why use timers?
 
