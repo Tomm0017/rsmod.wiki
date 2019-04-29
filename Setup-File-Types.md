@@ -16,4 +16,4 @@ As RS Mod uses special file types, it will be easier for you to inform IntelliJ 
 ```
 - Hit `Apply`
 
-All done!
+All done! You should now have an "RSMod Plugin" file on the `New` right-click menu
