@@ -17,7 +17,7 @@ This is a pretty simple plugin. Let's go over the lines of code that are labeled
 
 1. The package in which the file is located. It _is_ valid to not include a package, however if any other plugin uses the same name and doesn't specify a package in a similar fashion, there will be conflicting issues, which is why it's good to define the package.
 2. There are loads of ``on_xxx`` methods which you can use to define what your plugin does under certain circumstances. These methods can be found in the file ``gg.rsmod.game.plugin.KotlinPlugin``.
-3. ``player`` is defined automagically (behind-the-scenes) in a way that our ``.kts`` file can call it without needing to define it anywhere in the file. We then use ``Player.inventory``and add the item ``391`` with an amount of ``28``. This command will spawn 28 manta rays in your inventory.
+3. ``player`` is defined automagically (behind-the-scenes) in a way that our ``KotlinScript`` file can call it without needing to define it anywhere in the file. We then use ``Player.inventory``and add the item ``391`` with an amount of ``28``. This command will spawn 28 manta rays in your inventory.
 4. ``player.message`` will send a message to the player's chatbox.
 
 ## I want to create a "Timed" Task
