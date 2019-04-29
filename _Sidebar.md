@@ -1,6 +1,6 @@
 # Table of Contents
 * **User Guide**
-  * [[Setup]]
+  * [[Setup File Types]]
   * [[Creating Plugins]]
   * [[Attributes]]
   * [[Timers]]
