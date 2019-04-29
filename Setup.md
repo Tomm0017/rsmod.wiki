@@ -11,7 +11,7 @@ As RS Mod uses special file types, it will be easier for you to inform IntelliJ 
 - Set `Extension` to `plugin.kts`
 - Set the big box underneath to the following text:
     #if (${PACKAGE_NAME} && ${PACKAGE_NAME} != "")package ${PACKAGE_NAME}
-    #end``
+    #end
 - Hit `Apply`
 
 All done!
