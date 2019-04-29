@@ -1,8 +1,8 @@
-* Plugins must be created in **KotlinScript** files, notated by the ``.kts`` extension.
-* Plugin files **should always** be defined in lowercase with underscores for separation. For example if we want to create a fishing plugin, we may make a file named ``fishing.kts``
+* Plugins must be created in **KotlinScript** files, notated by the ``.plugin.kts`` extension.
+* Plugin files **should always** be defined in lowercase with underscores for separation. For example if we want to create a slayer shop plugin, we may make a file named ``slayer_shop.plugin.kts``
 
 ## I want to create a Command
-A command is an input received when a player types something in their chatbox, prefixed with `::`. For example `::food`. We would create a file named (including its extension) ``food_command.kts``. It would contain the following code:
+A command is an input received when a player types something in their chatbox, prefixed with `::`. For example `::food`. We would create a file named (including its extension) ``food_command.plugin.kts``. It would contain the following code:
 
 ```kotlin    
 package gg.rsmod.plugins.content.test // 1
